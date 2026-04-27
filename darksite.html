@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecmilenio | Información Oficial</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --verde:#00a78e;
+  --verde-oscuro:#006d5b;
+  --verde-suave:#eaf7f4;
+  --gris:#f6f8f9;
+  --texto:#1a1a1a;
+  --muted:#6b7280;
+  --borde:#e6e9ec;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:var(--gris);
+  color:var(--texto);
+  line-height:1.75;
+}
+
+/* TOP BAR */
+.topbar{
+  background:#ffffff;
+  border-bottom:1px solid var(--borde);
+  padding:6px 40px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* NAVBAR */
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#ffffff;
+  border-bottom:1px solid var(--borde);
+  padding:14px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:600;
+  color:var(--verde-oscuro);
+}
+
+.logo svg{width:34px;height:34px}
+
+.navlinks{
+  display:flex;
+  gap:22px;
+  font-size:14px;
+}
+
+.navlinks a{
+  text-decoration:none;
+  color:#374151;
+  padding-bottom:4px;
+}
+
+.navlinks a.active{
+  border-bottom:2px solid var(--verde);
+  color:#000;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  background:linear-gradient(90deg,#006d5b,#00a78e);
+  color:white;
+  padding:95px 20px 105px;
+  text-align:center;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.05);
+}
+
+.hero h1{
+  position:relative;
+  font-size:28px;
+  font-weight:500;
+  margin-bottom:20px;
+}
+
+.hero blockquote{
+  position:relative;
+  font-style:italic;
+  border-left:3px solid white;
+  padding-left:12px;
+  display:inline-block;
+}
+
+/* MAIN */
+.main{
+  max-width:960px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+/* CARD SECTIONS */
+section{
+  background:#ffffff;
+  border:1px solid var(--borde);
+  border-radius:10px;
+  padding:35px 30px;
+  margin-bottom:30px;
+  box-shadow:0 6px 20px rgba(0,0,0,.04);
+  opacity:0;
+  transform:translateY(18px);
+  transition:.5s ease;
+}
+
+section.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+h2{
+  color:var(--verde-oscuro);
+  font-weight:600;
+  font-size:20px;
+  margin-bottom:18px;
+}
+
+p{margin-bottom:14px}
+
+/* DESTACADO */
+.highlight{
+  background:var(--verde-suave);
+  padding:20px;
+  border-left:4px solid var(--verde);
+  margin:20px 0;
+  border-radius:6px;
+}
+
+/* SUB BLOQUES */
+.sub{
+  margin-top:16px;
+  padding-left:15px;
+  border-left:2px solid #dfe6e9;
+}
+
+/* FAQ COLLAPSIBLE */
+details{
+  margin-bottom:12px;
+  border-top:1px solid var(--borde);
+  padding-top:10px;
+}
+summary{
+  cursor:pointer;
+  font-weight:500;
+}
+
+/* BACK TO TOP */
+.top-btn{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:var(--verde);
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:12px;
+}
+
+/* FOOTER */
+.footer{
+  background:#ffffff;
+  border-top:1px solid var(--borde);
+  padding:40px 20px;
+  font-size:13px;
+}
+
+.footer-inner{
+  max-width:900px;
+  margin:auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">Información institucional oficial</div>
+
+<div class="navbar">
+  <div class="logo">
+    <svg viewBox="0 0 24 24" fill="#00a78e">
+      <circle cx="12" cy="12" r="10"/>
+      <rect x="7" y="7" width="10" height="10" fill="white"/>
+    </svg>
+    TECMILENIO
+  </div>
+
+  <div class="navlinks">
+    <a href="#info">Información</a>
+    <a href="#acciones">Acciones</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>Actualización institucional sobre el caso reportado en 2025 – Campus Las Torres</h1>
+  <blockquote>“Nuestra prioridad absoluta es la integridad de nuestra comunidad.”</blockquote>
+</div>
+
+<div class="main">
+
+<section id="info">
+<p>En Tecmilenio asumimos con seriedad y responsabilidad los hechos reportados en Marzo del 2025 dentro de nuestras instalaciones. Con base en la información disponible y en coordinación con las autoridades competentes, se presentó una denuncia relacionada con un presunto incidente ocurrido dentro del Campus Las Torres durante 2025, en el que se señala la posible afectación a un estudiante en condición de vulnerabilidad.</p>
+
+<p>El caso fue formalmente turnado a las instancias correspondientes, activándose los procesos legales aplicables. De manera paralela, la institución activó sus protocolos internos de atención y revisión.</p>
+
+<p>Durante el desarrollo del caso, se han expresado inquietudes públicas sobre la actuación inicial de la institución, particularmente en la aplicación de protocolos y en la comunicación con la familia. Escuchamos estos señalamientos con seriedad, y forman parte de un proceso de revisión que ya se encuentra en curso.</p>
+
+<p>Por respeto al debido proceso, a la confidencialidad y a la protección de las personas involucradas, no se compartirán datos no confirmados ni información sensible.</p>
+
+<p>A la persona afectada y a su familia, les expresamos una empatía genuina y respetuosa. Reconocemos que ninguna declaración sustituye lo vivido, pero sí define cómo respondemos. Nuestra responsabilidad es actuar con sensibilidad, con firmeza y con un compromiso claro hacia la protección de cada integrante de nuestra comunidad.</p>
+
+<p>Este espacio existe para informar con claridad, evitar la desinformación y compartir de manera transparente las acciones que estamos implementando.</p>
+</section>
+
+<section>
+<h2>Posicionamiento institucional</h2>
+
+<p>En Tecmilenio sostenemos con claridad que:</p>
+
+<p>La seguridad de nuestra comunidad es un principio irrenunciable</p>
+<p>Cualquier situación que la comprometa debe atenderse con responsabilidad inmediata</p>
+<p>Escuchar, reconocer y mejorar forma parte de nuestra obligación institucional</p>
+
+<p>No minimizamos lo ocurrido. Tampoco trasladamos responsabilidad a la persona afectada. Este caso nos exige actuar, revisar y fortalecer.</p>
+</section>
+
+<section id="acciones">
+<h2>Acciones implementadas</h2>
+
+<p>Nuestra respuesta se ha enfocado en tres líneas: colaboración, contención y mejora.</p>
+
+<div class="sub">
+<p>Colaboración con autoridades</p>
+<p>Hemos mantenido coordinación con las autoridades competentes, proporcionando la información necesaria dentro del marco legal.</p>
+</div>
+
+<div class="sub">
+<p>Medidas de contención</p>
+<p>Se activaron los protocolos institucionales y se implementaron acciones para preservar la seguridad dentro del campus.</p>
+</div>
+
+<div class="sub">
+<p>Revisión institucional</p>
+<p>Se inició un proceso interno de revisión que ha derivado en ajustes operativos y administrativos, enfocados en fortalecer la capacidad de respuesta institucional.</p>
+</div>
+
+</section>
+
+<section>
+<h2>Fortalecimiento de protocolos</h2>
+
+<p>Este caso nos ha llevado a una revisión profunda de nuestros mecanismos institucionales.</p>
+
+<p>Como resultado:</p>
+
+<p>Se han actualizado los protocolos de atención</p>
+<p>Se han reforzado los esquemas de supervisión</p>
+<p>Se ha implementado capacitación obligatoria para el personal</p>
+<p>Se han fortalecido los mecanismos de atención a estudiantes en situación de vulnerabilidad</p>
+
+<p>Estas acciones responden a una necesidad real: garantizar que la seguridad no sea una promesa, sino una práctica constante.</p>
+</section>
+
+<section id="faq">
+<h2>Preguntas Frecuentes</h2>
+
+<details>
+<summary>¿Qué medidas se tomaron con el personal involucrado?</summary>
+<p>Se llevó a cabo una reestructuración administrativa conforme a procesos internos de evaluación, asegurando el cumplimiento de los estándares institucionales.</p>
+</details>
+
+<details>
+<summary>¿Cómo se garantiza la seguridad de los alumnos?</summary>
+<p>Se implementó un “Protocolo de Acompañamiento Seguro”, que contempla supervisión, atención especializada y capacitación del personal.</p>
+</details>
+
+<details>
+<summary>¿Por qué hubo restricciones de acceso al campus?</summary>
+<p>Estas medidas se establecieron para proteger la integridad de las investigaciones y mantener un entorno seguro, en apego al marco legal correspondiente.</p>
+</details>
+
+</section>
+
+<section>
+<h2>Compromiso institucional</h2>
+
+<p>Las instituciones educativas operan en entornos dinámicos donde la prevención y la respuesta requieren coordinación constante entre personas, procesos y autoridades.</p>
+
+<p>Este caso ha puesto de manifiesto áreas que deben fortalecerse, particularmente en la implementación oportuna de protocolos y en la comunicación institucional en momentos críticos.</p>
+
+<p>Lejos de ignorarlo, asumimos este contexto como una oportunidad de revisión profunda para reforzar nuestras capacidades de atención, respuesta y acompañamiento.</p>
+
+<p>Nuestro compromiso es claro: aprender, mejorar y garantizar entornos seguros para toda nuestra comunidad.</p>
+</section>
+
+<section id="contacto">
+<h2>Atención a comunidad afectada</h2>
+
+<p>Sabemos que cada situación requiere atención particular.</p>
+
+<p>Para quienes necesiten orientación, acompañamiento o canalización institucional, ponemos a disposición el siguiente canal:</p>
+
+<p>comunidad.segura@servicios.tecmilenio.mx</p>
+
+<p>Este canal está destinado a brindar atención directa, con un enfoque de respeto, confidencialidad y acompañamiento.</p>
+</section>
+
+<section>
+<h2>Atención a medios de comunicación</h2>
+
+<p>Reconocemos el papel de los medios en la construcción de una conversación informada.</p>
+
+<p>Para solicitudes de información, aclaraciones o posicionamientos institucionales:</p>
+
+<p>comunicacion@tecmilenio.mx</p>
+
+<p>La institución atenderá de manera responsable, priorizando información confirmada y respetando los procesos legales en curso.</p>
+</section>
+
+<section>
+<h2>Canales de seguimiento</h2>
+
+<p>Invitamos a la comunidad a mantenerse informada a través de los canales oficiales de la institución.</p>
+
+<p>En un entorno donde la información circula con rapidez, es fundamental privilegiar fuentes verificadas para evitar desinformación o interpretaciones inexactas.</p>
+
+<p>Nuestro compromiso es comunicar con claridad, oportunidad y responsabilidad.</p>
+</section>
+
+<section>
+<h2>Compromiso de actualización continua</h2>
+
+<p>La gestión de este caso no es un momento aislado, sino un proceso que requiere seguimiento constante.</p>
+
+<p>Este espacio se actualizará conforme exista información confirmada que contribuya a la comprensión del caso y a la tranquilidad de la comunidad.</p>
+
+<p>Nuestro enfoque se basa en tres principios:</p>
+
+<p>Transparencia responsable</p>
+<p>Respeto al debido proceso</p>
+<p>Cuidado de las personas</p>
+</section>
+
+</div>
+
+<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<div class="footer">
+  <div class="footer-inner">
+    <p>Canal de denuncia anónima: Línea ética institucional</p>
+    <p>Contacto: comunidad.segura@servicios.tecmilenio.mx</p>
+    <p>Aviso de privacidad</p>
+    <p>Universidad Tecmilenio D.R. Enseñanza e Investigación Superior, A.C. Monterrey, N.L. México 2023.</p>
+  </div>
+</div>
+
+<script>
+const sections=document.querySelectorAll("section");
+const links=document.querySelectorAll(".navlinks a");
+
+window.addEventListener("scroll",()=>{
+  sections.forEach((s,i)=>{
+    const top=s.getBoundingClientRect().top;
+    if(top<window.innerHeight-60){
+      s.classList.add("visible");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
